@@ -31,9 +31,31 @@ const mahati = {
 
 <table width="100%"><tr><td width="50%"><h3><a href="https://github.com/Mahatibadhe05/AI-Agent-Portfolio">AI Agent Portfolio</a></h3>Four practical AI agent projects developed for the BHASA initiative.<br/><br/><code>TypeScript</code> · <code>AI Agents</code></td><td width="50%"><h3>Kamkho</h3>E-commerce platform with integrated product and order management.<br/><br/><code>React</code> · <code>Private project</code></td></tr><tr><td><h3><a href="https://github.com/Mahatibadhe05/SpendWiseAI">SpendWiseAI</a></h3>Personal finance management application.<br/><br/><code>Dart</code></td><td><h3><a href="https://github.com/Mahatibadhe05/PrepPulse">PrepPulse</a></h3>Academic performance tracking and progress visualization.<br/><br/><code>Flutter</code> · <code>Dart</code></td></tr></table>
 
-## GitHub Analytics
 
-<p align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mahatibadhe05&amp;show_icons=true&amp;bg_color=F5F3FF&amp;title_color=51458C&amp;text_color=293858&amp;icon_color=668ACB&amp;border_color=DAD4F2" alt="GitHub statistics" /> <img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahatibadhe05&amp;layout=compact&amp;bg_color=F0F5FF&amp;title_color=51458C&amp;text_color=293858&amp;border_color=DAD4F2" alt="Top languages" /></p>
-<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahatibadhe05&amp;bg_color=F5F3FF&amp;color=51458C&amp;line=8C9DDF&amp;point=668ACB&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity" /></p>
+## 📊 GitHub Analytics
 
-<p align="center"><i>Build. Experiment. Automate. Learn.</i></p>
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mahatibadhe05&show_icons=true&bg_color=F5F3FF&title_color=51458C&text_color=293858&icon_color=668ACB&border_color=DAD4F2&border_radius=12&hide_rank=true" alt="GitHub Stats" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahatibadhe05&layout=compact&bg_color=F5F3FF&title_color=51458C&text_color=293858&border_color=DAD4F2&border_radius=12" alt="Top Languages" />
+
+</div>
+
+### Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahatibadhe05&bg_color=F5F3FF&color=51458C&line=8C9DDF&point=668ACB&area=true&area_color=DCD6FA&hide_border=true&radius=12" alt="Contribution Activity Graph" />
+</p>
+
+### Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mahatibadhe05&background=F5F3FF&border=DAD4F2&stroke=DAD4F2&ring=8C9DDF&fire=668ACB&currStreakNum=51458C&sideNums=51458C&currStreakLabel=51458C&sideLabels=293858&dates=668ACB&border_radius=12" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <i>Build. Experiment. Automate. Learn.</i>
+</p>
