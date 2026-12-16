@@ -42,11 +42,13 @@ const mahati = {
 
 </div>
 
+
 ### Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahatibadhe05&bg_color=F5F3FF&color=51458C&line=8C9DDF&point=668ACB&area=true&area_color=DCD6FA&hide_border=true&radius=12" alt="Contribution Activity Graph" />
+  <img width="100%" src="https://ghchart.rshah.org/9B8DD9/Mahatibadhe05" alt="GitHub Contribution Calendar" />
 </p>
+
 
 ### Contribution Streak
 
